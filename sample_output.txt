@@ -1,0 +1,5 @@
+[*] Starting IAM policy audit...
+[CRITICAL] User 's3-remediator' - Risky permission: s3:*
+[HIGH] User 'ec2-admin' - Risky permission: sts:AssumeRole
+[MEDIUM] Role 'AppRole' - Risky permission: ec2:ModifyInstanceAttribute
+[*] Audit complete.
